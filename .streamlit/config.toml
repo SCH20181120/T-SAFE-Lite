@@ -1,0 +1,32 @@
+[server]
+address = "127.0.0.1"
+headless = true
+maxUploadSize = 50
+fileWatcherType = "poll"
+runOnSave = true
+
+[browser]
+gatherUsageStats = false
+
+[client]
+showErrorDetails = false
+
+[theme]
+base = "dark"
+primaryColor = "#73B9EF"
+backgroundColor = "#0D182B"
+secondaryBackgroundColor = "#172840"
+textColor = "#F1F6FC"
+font = "sans serif"
+
+[theme.light]
+primaryColor = "#28569B"
+backgroundColor = "#FFFFFF"
+secondaryBackgroundColor = "#EEF4FB"
+textColor = "#172D4B"
+
+[theme.dark]
+primaryColor = "#73B9EF"
+backgroundColor = "#0D182B"
+secondaryBackgroundColor = "#172840"
+textColor = "#F1F6FC"
