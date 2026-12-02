@@ -1,0 +1,26 @@
+# T-SAFE 촬영용 화면 설정 (start_demo.bat → demo/app_demo.py 전용)
+# 원래 화면 설정은 ../../.streamlit/config.toml 이며 바꾸지 않았습니다.
+# 밝은 테마 하나만 정의합니다. 컴퓨터가 다크 모드여도 촬영용 화면은 밝게 나옵니다.
+[server]
+address = "127.0.0.1"
+port = 8502
+headless = true
+maxUploadSize = 50
+runOnSave = false
+fileWatcherType = "none"
+
+[browser]
+gatherUsageStats = false
+
+[client]
+showErrorDetails = false
+toolbarMode = "minimal"
+showSidebarNavigation = false
+
+[theme]
+base = "light"
+primaryColor = "#2B4A72"
+backgroundColor = "#FFFFFF"
+secondaryBackgroundColor = "#F3F5F8"
+textColor = "#1F2A37"
+baseFontSize = 18

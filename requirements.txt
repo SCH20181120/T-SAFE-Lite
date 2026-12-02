@@ -1,0 +1,6 @@
+streamlit==1.63.0
+pandas==2.3.3
+openpyxl==3.1.5
+python-docx==1.2.0
+reportlab==4.4.3
+pypdf>=6,<7

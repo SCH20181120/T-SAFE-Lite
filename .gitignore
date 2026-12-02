@@ -1,0 +1,6 @@
+.venv/
+.venv-repair/
+__pycache__/
+*.pyc
+*.xlsx
+.report-qa/
